@@ -34,5 +34,5 @@ The following pins need to be connected between the Trinket MO and the MFRC522 f
 Either open an issue (for bugs OR feature requests) against this repository, or visit [The Dangerous Things Forum](https://forum.dangerousthings.com/t/improved-keyboard-wedge/12642)
 
 ## Cases
-At least one person on the Dangerous Things Forum has been working on a 3D printable case design.  Links will be added as I am made aware of them.
+[Case design by Xemon](https://cults3d.com/en/3d-model/tool/improved-keyboard-wedge-rc522)
 
